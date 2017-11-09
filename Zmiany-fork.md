@@ -1,0 +1,30 @@
+Zmiany wprowadzaj kolejno, zgodnie z punktami opisu, za każdym testując i zatwierdzając je w repozytorium:
+
+1. Nowa sekcja dokumentu:
+
+```
+    <section id="section3" class="panel panel-default">
+        <div class="panel-heading">
+            <h3 class="panel-title">Section3 title</h3>
+        </div>
+        <div class="panel-body">
+            Section3 content
+        </div>
+        <footer class="panel-footer">
+            Section3 footer
+        </footer>
+    </section>
+```
+
+2. Tytuł sekcji 3: 
+
+`Scentralizowany system kontroli wersji.`
+
+3. Zawartość sekcji 3:
+
+`W scentralizowanych systemach kontroli wersji istnieje jedno centralne repozytorium, przechowujące wszystkie jednostki poddane kontroli wersji oraz wielu klientów, którzy łącząc się z nim za pośrednictwem usługi, uzyskują dostęp do poszczególnych wersji się dokumentów.`
+
+4. Stopka sekcji 3:
+
+`<a href="http://git-scm.com/book/pl/Pierwsze-kroki-Wprowadzenie-do-kontroli-wersji#Scentralizowane-systemy-kontroli-wersji">Git - podręcznik</a>`
+
